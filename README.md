@@ -5,10 +5,10 @@ Palette Cam is an interactive colour discovery tool that makes finding and explo
 
 ## ✨ Features
 
-- ** Colour Picker:** Easily select a starting colour using the interactive colour picker or enter a specific hex code.
+- **Colour Picker:** Easily select a starting colour using the interactive colour picker or enter a specific hex code.
 - **Palette Cam:** Point your camera at any item to capture its colour and retrieve its exact colour code.
-- ** Colour Code Formats:** Get colour codes in your preferred format.
-- ** Colour Palette Generation:** Instantly generate three types of palettes based on your starting colour:
+- **Colour Code Formats:** Get colour codes in your preferred format.
+- **Colour Palette Generation:** Instantly generate three types of palettes based on your starting colour:
   - Complementary
   - Analogous
   - Monochromatic
